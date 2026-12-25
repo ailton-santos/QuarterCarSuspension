@@ -74,11 +74,11 @@ $$m_u \ddot z_u = F_t + F_s + F_d + F_{bs} - F_{pre} - m_u g$$
 
 $$\dot z = -\gamma |\dot x| z |z|^{n-1} - \beta \dot x |z|^n + A \dot x$$
 
-$$F_d = c_0(I, T)\,\dot x + k_0 x + \alpha(I)\, z$$
+$$F_d = c_0(I, T) \ \dot x + k_0 x + \alpha(I) \  z$$
 
 **Thermal node:** $C_{th}\dot T = \max(0, F_d \dot x) - G_{amb}(T - T_{amb})$, with viscous damping scaled by $e^{-\beta_{th}(T - T_{amb})}$.
 
-**Controller:** $F^{*} = -(K_1 z_s + K_2 \hat v_s + K_3 z_u + K_4 v_u)$. The coil voltage is $\min(V_{max}, V_{max}|F^{*}|/F_{sat})$ when $F^{*}(\hat v_s - v_u) < 0$, and zero otherwise.
+**Controller:** $F^{\star} = -(K_1 z_s + K_2 \hat v_s + K_3 z_u + K_4 v_u)$. The coil voltage is $\min(V_{max}, V_{max}|F^{\star}|/F_{sat})$ when $F^{\star}(\hat v_s - v_u) < 0$, and zero otherwise.
 
 > The gains are fixed, manually specified values in an LQR state-feedback structure. The library does not solve the Riccati equation.
 
