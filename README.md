@@ -1,5 +1,7 @@
 # QuarterCarSuspension
 
+![Concept illustration of a quarter-car suspension prototype with data acquisition](1798223684042_image.png)
+
 **A multiphysics 2-DOF quarter-car suspension library in Modelica**, comparing a thermally degrading passive damper with a semi-active magnetorheological (MR) damper under clipped-optimal control.
 
 ![Modelica](https://img.shields.io/badge/Modelica-MSL%204.0.0-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Status](https://img.shields.io/badge/Status-Work%20in%20progress-orange)
